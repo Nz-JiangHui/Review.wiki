@@ -24,7 +24,9 @@ var myApp = angular.module("myApp", [])
     }
 ```
 # 2、在config中加入拦截响应服务
+```js
 app.config(function ($httpProvider) {
     $httpProvider.interceptors.push('UserInterceptor');
 });
+```
 
