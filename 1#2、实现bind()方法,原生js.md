@@ -15,7 +15,7 @@ if(!Function.prototype.bind) {
       fBound = function() {
         return fToBind.apply(
            this instanceof fNop
-           ?this,
+           ?this
            : oThis,
            aArgs.concat(Array.prototype.slice.call(arguments))); 
       };
